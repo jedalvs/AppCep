@@ -1,0 +1,13 @@
+{
+    "kiroAgent.configureMCP": "Disabled",
+    "files.associations": {
+        "*.vue": "vue"
+    },
+    "editor.quickSuggestions": {
+        "strings": true
+    },
+    "css.validate": true,
+    "tailwindCSS.experimental.classRegex": [
+        ["class:\\s*?[\"'`]([^\"'`]*).*?[\"'`]", "[\"'`]([^\"'`]*).*?[\"'`]"]
+    ]
+}

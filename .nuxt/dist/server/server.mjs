@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/User/Kiro/app3/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
