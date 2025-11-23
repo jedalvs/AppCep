@@ -11,6 +11,7 @@
           />
           <BaseButton 
             text="Buscar"
+            variant="red"
             @click="handleSearch"
           />
         </div>
